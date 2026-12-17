@@ -1,0 +1,6 @@
+{
+  "name": "VENDOORA",
+  "description": "Global real estate marketplace for buying, selling, and renting properties worldwide with multi-currency conversion and verified owner management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
